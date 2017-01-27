@@ -2,4 +2,4 @@
 - Each room can have an unlimited number of each type of sensor
 - Sensor Emulator can be launched from within the main desktop application
 - The sensors do not have a specific location within each room, they just belong to a room
-- The soap web service is only accessible using a curl command from the command prompt
+- The soap web service is only accessible using a curl command from the command prompt, or by using the Web Application
