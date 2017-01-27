@@ -1,1 +1,3 @@
 - Every customer has one house only
+- Each room can have an unlimited number of each type of sensor
+- Sensor Emulator can be launched from within the main desktop application
